@@ -106,3 +106,9 @@ y el repositorio remoto se encuentra alojado en GitHub.
 - Añadir capturas del terminal para mostrar la salida esperada de cada comando.
 - Incluir un ejemplo de `git restore --staged` para retirar un archivo del área de preparación.
 - Ampliar la guía con un ejercicio de sincronización que use `git push` y `git pull`.
+
+## Recomendaciones de seguridad
+
+- Antes de hacer el commit, revisa `git diff --cached` para comprobar qué contenido quedará registrado y detectar datos personales o credenciales por error.
+- Añade a `.gitignore` los archivos locales con secretos, como `.env` o las claves privadas. Si un archivo ya está bajo seguimiento, añadirlo a `.gitignore` no impedirá que Git siga registrando sus cambios.
+- Si vas a publicar el repositorio, configura con `git config --local user.email` la dirección `noreply` de GitHub para evitar publicar tu correo personal en los nuevos commits.
