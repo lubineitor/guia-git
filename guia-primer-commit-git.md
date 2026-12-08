@@ -62,10 +62,13 @@ Puedes comprobar qué pasa si vuelves a editar el archivo antes del commit.
 ```text
 git commit -m "Añade el README inicial"
 git log -1 --oneline
+git show HEAD:README.md
 git status --short
 ```
 
-`git log` muestra el identificador abreviado del commit seguido de **Añade el README inicial**. Si `git status --short` no muestra ninguna línea, la carpeta está al día con la versión que acabas de guardar.
+- Comprueba que `git log -1 --oneline` muestra el identificador abreviado y el mensaje **Añade el README inicial**.
+- Revisa que `git show HEAD:README.md` devuelve el contenido que quedó guardado en el commit, incluida la línea adicional si la preparaste.
+- Si `git status --short` no muestra ninguna línea, no quedan cambios pendientes. Si aparece algún archivo, revisa su estado para saber si lo has dejado fuera del commit.
 
 ## Consulta el historial
 
