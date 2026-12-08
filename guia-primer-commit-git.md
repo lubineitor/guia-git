@@ -100,3 +100,9 @@ Esta documentación se ha elaborado utilizando Markdown.
 
 El control de versiones se realiza mediante Git
 y el repositorio remoto se encuentra alojado en GitHub.
+
+## Próximas mejoras
+
+- Añadir capturas del terminal para mostrar la salida esperada de cada comando.
+- Incluir un ejemplo de `git restore --staged` para retirar un archivo del área de preparación.
+- Ampliar la guía con un ejercicio de sincronización que use `git push` y `git pull`.
