@@ -6,6 +6,7 @@ Esta guía está dirigida a quienes empiezan a usar Git. Crearás un repositorio
 
 - [Antes de empezar](#antes-de-empezar)
 - [Pasos](#pasos)
+- [Consulta el historial](#consulta-el-historial)
 - [Problemas frecuentes](#problemas-frecuentes)
 
 ## Antes de empezar
@@ -59,6 +60,20 @@ git status --short
 ```
 
 `git log` muestra el identificador abreviado del commit seguido de **Añade el README inicial**. Si `git status --short` no muestra ninguna línea, la carpeta está al día con la versión que acabas de guardar.
+
+## Consulta el historial
+
+Desde la carpeta `practica-git`, usa estos comandos para ver el historial resumido y revisar el cambio del último commit en el archivo del ejercicio.
+
+```text
+git log --oneline
+git show HEAD -- README.md
+```
+
+- `git log --oneline` muestra el identificador abreviado y el mensaje de cada commit. El más reciente aparece arriba en un historial lineal como el del ejercicio.
+- `git show HEAD -- README.md` muestra los cambios del último commit en ese archivo. Las líneas del cambio que empiezan por `+` se añadieron y las que empiezan por `-` se eliminaron. Si se reemplaza una línea, el diff muestra el texto anterior con `-` y el nuevo con `+`.
+
+Para revisar un commit anterior, copia su identificador de `git log --oneline` y escríbelo en lugar de `HEAD`.
 
 ## Problemas frecuentes
 
