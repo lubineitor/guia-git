@@ -93,3 +93,10 @@ Para revisar un commit anterior, copia su identificador de `git log --oneline` y
 | `pathspec 'README.md' did not match any files` | Comprueba que guardaste el archivo en `practica-git` con el nombre exacto `README.md`. |
 
 Para entender qué ocurre entre `git add` y `git commit`, consulta el capítulo [Guardando cambios en el repositorio](https://git-scm.com/book/es/v2/Fundamentos-de-Git-Guardando-cambios-en-el-Repositorio) del libro *Pro Git*.
+
+## Información del proyecto
+
+Esta documentación se ha elaborado utilizando Markdown.
+
+El control de versiones se realiza mediante Git
+y el repositorio remoto se encuentra alojado en GitHub.
