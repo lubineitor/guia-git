@@ -47,9 +47,15 @@ git config --local user.email "tu-correo@example.com"
    git diff --cached
    ```
 
-El primer comando muestra `?? README.md` porque Git aún no sigue el archivo. Después de prepararlo con `git add`, la salida de `git diff --cached` incluye la línea `+# Mi primera práctica con Git`.
+En la salida de `git status --short`, `?? README.md` indica que el archivo es nuevo y todavía no está bajo seguimiento. Tras ejecutar `git add README.md`, el estado cambia a `A  README.md` y `git diff --cached` muestra la línea añadida `+# Mi primera práctica con Git`.
 
-> Si editas el archivo después de ejecutar `git add`, vuelve a prepararlo para incluir esos cambios en el commit.
+Puedes comprobar qué pasa si vuelves a editar el archivo antes del commit.
+
+1. Añade al final de `README.md` una línea de texto y guarda el archivo.
+2. Ejecuta `git diff -- README.md` para ver la edición que todavía no has preparado. Ejecuta `git diff --cached -- README.md` para ver la versión que Git tiene preparada para el commit.
+3. Ejecuta de nuevo `git add README.md` y repite `git diff --cached -- README.md`. La última línea ya aparecerá entre los cambios preparados.
+
+> Si prefieres continuar con el ejemplo original, puedes pasar al commit en cuanto hayas revisado la primera versión preparada.
 
 ### 3. Guarda el commit y verifica el resultado
 
